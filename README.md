@@ -103,7 +103,7 @@ python -m oprd.prepare --task reasoning
 python -m oprd.prepare --task code
 ```
 
-Generated files go to `datasets/`, which is ignored by Git. The reasoning generators retain the fixed seed and split rules, including Binary Matrix train/test deduplication. Math preparation reads `data/math_sources.lock.json` to select exact DAPO/AIME/HMMT revisions, verify source SHA-256 values, and check the prepared prompts/answers against the original experiment inputs. Code preparation retains the validated evaluation subsets and official HumanEval+ test snapshot. [Dataset details and Agent setup →](docs/reproduction.md#data-and-evaluation-provenance)
+Generated files go to `datasets/`, which is ignored by Git. The reasoning generators retain the fixed seed and split rules, including Binary Matrix train/test deduplication. Math preparation reads [`data/math_sources.lock.json`](data/math_sources.lock.json) to select exact DAPO/AIME/HMMT revisions, verify source SHA-256 values, and check the prepared prompts/answers against the original experiment inputs. Code preparation retains the validated evaluation subsets and official HumanEval+ test snapshot. [Dataset details and Agent setup →](docs/reproduction.md#data-and-evaluation-provenance)
 
 ## 🔎 Implementation Overview
 
